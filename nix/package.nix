@@ -8,5 +8,5 @@ buildGoModule (finalAttrs: {
 
   src = ./..;
 
-  vendorHash = "sha256-lYmhaB2GmBo2WGSLT4uKcNe8YEqMXf1R3OZ6xuKxCKY=";
+  vendorHash = "sha256-C0rXfMGK4P9KA7QhKEkvr4qIWZt3bewjRX3Qh5fwlsk=";
 })
